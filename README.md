@@ -25,3 +25,5 @@
 # APNS
 
 Helpful extensions and abstractions for using [`APNSwift`](http://github.com/kylebrowning/APNSwift.git)
+
+This package is not needed for Vapor 5. You can use [`APNSwift`](http://github.com/kylebrowning/APNSwift.git) directly.

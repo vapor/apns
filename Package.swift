@@ -13,7 +13,7 @@ let package = Package(
         .library(name: "VaporAPNS", targets: ["VaporAPNS"])
     ],
     dependencies: [
-        .package(url: "https://github.com/kylebrowning/APNSwift.git", from: "7.0.1"),
+        .package(url: "https://github.com/kylebrowning/APNSwift.git", from: "8.0.0"),
         .package(url: "https://github.com/vapor/vapor.git", from: "5.0.0-beta.3"),
         .package(url: "https://github.com/apple/swift-log.git", from: "1.14.0"),
         .package(url: "https://github.com/apple/swift-nio.git", from: "2.98.0"),

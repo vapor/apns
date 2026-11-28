@@ -28,8 +28,8 @@ func testConfiguration(environment: APNSEnvironment = .development) throws -> AP
 }
 
 /// Runs `test` with a fresh ``APNSClients``, shutting its clients down afterwards.
-func withClients(_ test: (APNSClients) async throws -> Void) async throws {
-    let clients = APNSClients()
+func withClients(_ test: (VaporAPNS.APNSClients) async throws -> Void) async throws {
+    let clients = VaporAPNS.APNSClients()
     do {
         try await test(clients)
     } catch {
@@ -39,8 +39,8 @@ func withClients(_ test: (APNSClients) async throws -> Void) async throws {
     await clients.shutdown()
 }
 
-extension APNSClients.ID {
-    static var custom: APNSClients.ID {
+extension VaporAPNS.APNSClients.ID {
+    static var custom: VaporAPNS.APNSClients.ID {
         .init(string: "custom")
     }
 }

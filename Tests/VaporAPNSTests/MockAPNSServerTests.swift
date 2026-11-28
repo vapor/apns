@@ -58,7 +58,7 @@ func testMultipleAPNSClients() async throws {
 
 @Test("APNs Client Shutdown")
 func testAPNSClientShutdown() async throws {
-    let apns = APNSClients()
+    let apns = VaporAPNS.APNSClients()
     await apns.use(
         try testConfiguration(),
         responseDecoder: JSONDecoder(),
@@ -76,7 +76,7 @@ func testAPNSClientShutdown() async throws {
 
 @Test("Shuts down with the service group")
 func testServiceShutdown() async throws {
-    let apns = APNSClients()
+    let apns = VaporAPNS.APNSClients()
     await apns.use(
         try testConfiguration(),
         responseDecoder: JSONDecoder(),
@@ -120,7 +120,7 @@ func testConvenienceConfigurationMethod() async throws {
 @Test("Registers as an application service")
 func testAddService() async throws {
     try await withApp { app in
-        let apns = APNSClients()
+        let apns = VaporAPNS.APNSClients()
         await apns.configure(try testAuthenticationMethod())
         app.addService(apns)
 
